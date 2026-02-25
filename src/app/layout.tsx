@@ -13,17 +13,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Query | Analytics Consulting",
-  description: "Expert analytics consulting. We build executive dashboards, customer analytics, and the infrastructure to make your business actually data-driven.",
-  keywords: ["analytics consulting", "data analytics", "executive dashboards", "business intelligence", "data engineering"],
+  title: "Query Ventures | Analytics Consulting",
+  description: "Expert analytics consulting. We build dashboards, customer analytics, and the infrastructure to make your business actually data-driven.",
+  keywords: ["analytics consulting", "data analytics", "dashboards", "business intelligence", "data engineering"],
   icons: {
     icon: "/logo-icon.png",
     apple: "/logo-icon.png",
   },
   openGraph: {
-    title: "The Query | Analytics Consulting",
-    description: "Expert analytics consulting. Executive dashboards, customer analytics, and data infrastructure.",
-    siteName: "The Query",
+    title: "Query Ventures | Analytics Consulting",
+    description: "Expert analytics consulting. Dashboards, customer analytics, and data infrastructure.",
+    siteName: "Query Ventures",
     type: "website",
   },
 };

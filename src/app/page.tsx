@@ -9,13 +9,13 @@ function Header() {
             <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg shadow-orange-500/25 group-hover:shadow-orange-500/40 transition-shadow">
               <Image
                 src="/logo-icon.png"
-                alt="The Query"
+                alt="Query Ventures"
                 width={32}
                 height={32}
                 className="w-full h-full object-cover"
               />
             </div>
-            <span className="font-semibold text-xl text-white">The Query</span>
+            <span className="font-semibold text-xl text-white">Query Ventures</span>
           </a>
           <nav className="hidden md:flex items-center gap-8">
             <a href="#services" className="text-zinc-400 hover:text-white transition-colors">
@@ -52,13 +52,13 @@ function Footer() {
             <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg shadow-orange-500/25 group-hover:shadow-orange-500/40 transition-shadow">
               <Image
                 src="/logo-icon.png"
-                alt="The Query"
+                alt="Query Ventures"
                 width={32}
                 height={32}
                 className="w-full h-full object-cover"
               />
             </div>
-            <span className="font-semibold text-xl text-white">The Query</span>
+            <span className="font-semibold text-xl text-white">Query Ventures</span>
           </a>
           <div className="flex items-center gap-6 text-zinc-500">
             <a href="#services" className="hover:text-white transition-colors">
@@ -67,13 +67,13 @@ function Footer() {
             <a href="#about" className="hover:text-white transition-colors">
               About
             </a>
-            <a href="mailto:hello@thequerydata.com" className="hover:text-white transition-colors">
+            <a href="mailto:kyle@query.ventures" className="hover:text-white transition-colors">
               Contact
             </a>
           </div>
         </div>
         <div className="border-t border-white/5 mt-8 pt-8 text-center text-zinc-600 text-sm">
-          <p>&copy; {new Date().getFullYear()} The Query Data. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Query Ventures. All rights reserved.</p>
         </div>
       </div>
     </footer>
@@ -89,7 +89,7 @@ function DashboardMockup() {
           <div className="w-3 h-3 rounded-full bg-red-500/80"></div>
           <div className="w-3 h-3 rounded-full bg-yellow-500/80"></div>
           <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
-          <span className="ml-3 text-zinc-500 text-xs font-medium">Executive Dashboard</span>
+          <span className="ml-3 text-zinc-500 text-xs font-medium">Analytics Dashboard</span>
           <div className="ml-auto flex items-center gap-1">
             <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
             <span className="text-green-500 text-xs">Live</span>
@@ -227,13 +227,13 @@ function Hero() {
               <span className="text-orange-400 text-sm font-medium">Analytics Consulting</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-5xl font-bold text-white leading-tight mb-6">
-              You&apos;re Flying Blind.<br />
+              Driving Your Business<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-400">
-                You Don&apos;t Have to Be.
+                Forward With Data.
               </span>
             </h1>
             <p className="text-xl text-zinc-400 mb-8 leading-relaxed">
-              We build executive dashboards, customer analytics, and the infrastructure to make your business actually data-driven.
+              Analytics consulting for growing companies. From dashboards and data infrastructure to experimentation and strategy, we help your team make better decisions, faster.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -266,27 +266,17 @@ function SoundFamiliar() {
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-zinc-900/30">
       <div className="max-w-4xl mx-auto">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8 text-center">
-          Sound familiar?
+          Your data can do more.
         </h2>
 
         <div className="space-y-6 text-lg text-zinc-400">
           <p>
-            You ask a question about your business and wait days for an answer. Or you get a number and you&apos;re not sure you trust it.
-          </p>
-          <p>
-            Your dashboards exist, but nobody really uses them. Reports are scattered across a dozen tools. Your team is busy, but you&apos;re not sure the analytics are actually driving decisions.
-          </p>
-          <p>
-            You know you should be testing things. Optimizing. Making decisions based on evidence. But it&apos;s not happening.
+            Most growing companies reach a point where the data exists but the insights don&apos;t flow easily. You know the answers are in there somewhere. They just need the right structure, the right tools, and the right strategy to come together.
           </p>
           <p className="text-white">
-            You have data. You&apos;re just not getting enough from it.
+            We partner with teams to build analytics that actually move the business forward. Clear, reliable, and built to scale.
           </p>
         </div>
-
-        <p className="text-xl text-orange-400 font-semibold text-center mt-8">
-          That&apos;s what we fix.
-        </p>
       </div>
     </section>
   );
@@ -301,24 +291,24 @@ function Services() {
             How we can help
           </h2>
           <p className="text-xl text-zinc-400">
-            Flexible engagement models&mdash;from one-off projects to ongoing partnership.
+            Flexible engagement models, from one-off projects to ongoing partnership.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
           <div className="bg-zinc-900/50 rounded-2xl p-8 border border-white/5 hover:border-orange-500/20 transition-colors">
-            <h3 className="text-2xl font-bold text-white mb-2">See Your Business Clearly</h3>
-            <p className="text-orange-400 font-medium mb-4">Executive Dashboards</p>
+            <h3 className="text-2xl font-bold text-white mb-2">Dashboards & Reporting</h3>
+            <p className="text-orange-400 font-medium mb-4">Clear views of what matters most.</p>
             <p className="text-zinc-400">
-              You&apos;re squinting through cluttered dashboards that don&apos;t tell you what you need to know. We build executive dashboards that are simple, complete, and actually get used. One view. Full pulse on your business.
+              We design and build dashboards that leadership and teams actually use. Simple, focused, and tailored to the decisions you need to make.
             </p>
           </div>
 
           <div className="bg-zinc-900/50 rounded-2xl p-8 border border-white/5 hover:border-orange-500/20 transition-colors">
-            <h3 className="text-2xl font-bold text-white mb-2">Become Actually Data-Driven</h3>
-            <p className="text-orange-400 font-medium mb-4">Stop guessing. Start testing.</p>
+            <h3 className="text-2xl font-bold text-white mb-2">Analytics Strategy</h3>
+            <p className="text-orange-400 font-medium mb-4">A roadmap for your data.</p>
             <p className="text-zinc-400">
-              Everyone says they&apos;re data-driven. Mostly that means dashboards nobody looks at. Being actually data-driven means running experiments, testing assumptions, and making decisions based on evidence.
+              Whether you&apos;re building an analytics function from scratch or leveling up what you have, we help you define the right metrics, set up the right tools, and build a practice that scales with your team.
             </p>
           </div>
 
@@ -326,15 +316,15 @@ function Services() {
             <h3 className="text-2xl font-bold text-white mb-2">Revenue & Customer Analytics</h3>
             <p className="text-orange-400 font-medium mb-4">Understand your customers and your revenue.</p>
             <p className="text-zinc-400">
-              Your payment data is a goldmine&mdash;but it&apos;s stuck in Stripe or scattered across systems. Churn, LTV, cohorts, revenue trends&mdash;we build the analytics to unlock it.
+              We help you connect your payment and product data so you can see the full picture. Churn, LTV, cohorts, revenue trends: everything in one place to make confident decisions about growth.
             </p>
           </div>
 
           <div className="bg-zinc-900/50 rounded-2xl p-8 border border-white/5 hover:border-orange-500/20 transition-colors">
-            <h3 className="text-2xl font-bold text-white mb-2">Not Sure Where to Start?</h3>
-            <p className="text-orange-400 font-medium mb-4">Let&apos;s figure it out together.</p>
+            <h3 className="text-2xl font-bold text-white mb-2">Data Infrastructure</h3>
+            <p className="text-orange-400 font-medium mb-4">The foundation everything else runs on.</p>
             <p className="text-zinc-400">
-              Something&apos;s not working. You&apos;re not sure if it&apos;s tools, process, or people. We&apos;ll help you figure it out&mdash;assess where you are, find the quick wins, and build a roadmap.
+              We help you build a reliable data foundation so your team can move faster and trust the numbers they&apos;re working with. Pipelines, warehouses, and transformations done right.
             </p>
           </div>
         </div>
@@ -429,7 +419,7 @@ function AboutUs() {
           </p>
           <div className="text-lg text-zinc-400 max-w-3xl mx-auto space-y-4">
             <p>
-              We&apos;re not a big agency that hands you off to junior analysts. We&apos;re a small team of senior data practitioners who&apos;ve spent years in the trenches&mdash;building analytics infrastructure, creating dashboards executives actually use, and helping companies become genuinely data-driven.
+              We&apos;re not a big agency that hands you off to junior analysts. We&apos;re a small team of senior data practitioners who&apos;ve spent years building analytics infrastructure, creating dashboards that actually get used, and helping companies become genuinely data-driven.
             </p>
           </div>
         </div>
@@ -484,14 +474,14 @@ function BookCall() {
           Let&apos;s Figure Out What You Need
         </h2>
         <p className="text-lg text-zinc-400 mb-4 max-w-2xl mx-auto">
-          We&apos;re not going to pitch you on a specific service. We&apos;ll have a conversation about what&apos;s actually going on and give you honest advice&mdash;even if that advice is &quot;you don&apos;t need us.&quot;
+          No pitch, no pressure. We&apos;ll talk through where you are, where you want to be, and whether we&apos;re the right fit to help you get there.
         </p>
         <p className="text-zinc-500 mb-8">
           Book a free, no-pressure 30-minute call.
         </p>
 
         <a
-          href="mailto:hello@thequerydata.com"
+          href="mailto:kyle@query.ventures"
           className="group relative inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-orange-600 text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all hover:shadow-xl hover:shadow-orange-500/30 hover:-translate-y-1"
         >
           <span className="relative z-10">Get in Touch</span>
@@ -558,7 +548,7 @@ function FinalCTA() {
           Ready to get more from your data?
         </h2>
         <p className="text-xl text-zinc-400 mb-8">
-          Let&apos;s have a conversation about what&apos;s not working and how to fix it.
+          Let&apos;s talk about where you are and where you want to go.
         </p>
         <a
           href="#book"
